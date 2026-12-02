@@ -21,7 +21,7 @@ something works.
 
 ## Portfolio
 
-My [technical writing portfolio](https://abartzgit.github.io/angelabartz/)
+My [technical writing portfolio](https://angelabartz.com/my-portfolio/)
 includes selected writing samples, documentation projects, and examples of
 my work with developer documentation and documentation systems.
 
@@ -94,11 +94,11 @@ I've built.
 
 | Article | Topic |
 | --- | --- |
-| [From Google Docs to GitHub Pages: Automating My D&D Campaign Notes](https://abartzgit.github.io/angelabartz/blog/automating-dnd-campaign-notes/) | An automated publishing workflow that allows Google Docs collaborators to publish their changes to GitHub |
-| [I Built a Lightweight CMS with Google Sheets and GitHub Pages](https://abartzgit.github.io/angelabartz/blog/lightweight-cms/) | My book group needed a website that was easy to update |
-| [Build a Free Search Chatbot for a MadCap Flare Help System](https://abartzgit.github.io/angelabartz/blog/build-free-chatbot-in-flare-help-system/) | Building a lightweight search chatbot for an existing help system |
-| [Create a Website with MkDocs and GitHub Pages](https://abartzgit.github.io/angelabartz/blog/mkdocs-site/) | Building and publishing a documentation-style website with MkDocs |
-| [The Value of a Technical Writing Manager](https://abartzgit.github.io/angelabartz/blog/tw-manager-value/) | How technical writing managers connect documentation, engineering, product, and organizational goals |
+| [From Google Docs to GitHub Pages: Automating My D&D Campaign Notes](https://angelabartz.com/blog/automating-dnd-campaign-notes/) | An automated publishing workflow that allows Google Docs collaborators to publish their changes to GitHub |
+| [I Built a Lightweight CMS with Google Sheets and GitHub Pages](https://angelabartz.com/blog/lightweight-cms/) | My book group needed a website that was easy to update |
+| [Build a Free Search Chatbot for a MadCap Flare Help System](https://angelabartz.com/blog/build-free-chatbot-in-flare-help-system/) | Building a lightweight search chatbot for an existing help system |
+| [Create a Website with MkDocs and GitHub Pages](https://angelabartz.com/blog/mkdocs-site/) | Building and publishing a documentation-style website with MkDocs |
+| [The Value of a Technical Writing Manager](https://angelabartz.com/blog/tw-manager-value/) | How technical writing managers connect documentation, engineering, product, and organizational goals |
 
 ## Presentations
 
